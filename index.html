@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard de Ventas</title>
+  <link rel="stylesheet" href="index.css">
+  <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+</head>
+<body>
+  <header>
+    <h1>📊 Dashboard de Ventas</h1>
+  </header>
+
+  <section class="dropzone" id="dropzone">
+    <p>Arrastra tu archivo Excel aquí 📂</p>
+  </section>
+
+  <section class="buttons">
+    <button id="clearBtn">Borrar Todo</button>
+  </section>
+
+  <!-- Contenedores ocultos -->
+  <section id="ventasMensualesSection" class="hidden"><h3>Ventas Mensuales</h3><canvas id="ventasMensuales"></canvas></section>
+  <section id="categoriaProductoSection" class="hidden"><h3>Categoría Producto</h3><canvas id="categoriaProducto"></canvas></section>
+  <section id="ventasGeneroSection" class="hidden"><h3>Ventas por Género</h3><canvas id="ventasGenero"></canvas></section>
+  <section id="ventasTallaSection" class="hidden"><h3>Ventas por Talla</h3><canvas id="ventasTalla"></canvas></section>
+  <section id="ventasColorSection" class="hidden"><h3>Colores más vendidos</h3><canvas id="ventasColor"></canvas></section>
+  <section id="totalBrutoSection" class="hidden"><h3>Distribución Total Bruto</h3><canvas id="totalBruto"></canvas></section>
+  <section id="metodoPagoSection" class="hidden"><h3>Método de Pago</h3><canvas id="metodoPago"></canvas></section>
+  <section id="canalVentasSection" class="hidden"><h3>Canal de Ventas</h3><canvas id="canalVentas"></canvas></section>
+  <section id="ventasCiudadSection" class="hidden"><h3>Ventas por Ciudad</h3><div id="map" style="height:400px;"></div></section>
+  <section id="ventasVendedorSection" class="hidden"><h3>Desempeño por Vendedor</h3><canvas id="ventasVendedor"></canvas></section>
+  <section id="estadoEntregaSection" class="hidden"><h3>Estado de Entrega</h3><canvas id="estadoEntrega"></canvas></section>
+
+  <script src="index.js"></script>
+</body>
+</html>
